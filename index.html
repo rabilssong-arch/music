@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Songwriting Generator (Genre DNA)</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white p-6">
+
+<div class="max-w-4xl mx-auto">
+  <h1 class="text-3xl font-bold mb-4">🎧 AI Songwriting Generator (Label-Level)</h1>
+
+  <div class="bg-gray-800 p-4 rounded-2xl mb-6">
+    <label class="block mb-2">Select Genre:</label>
+    <select id="genre" class="w-full p-2 rounded text-black">
+      <option value="tpop">T-POP</option>
+      <option value="kpop">K-POP</option>
+      <option value="rnb">R&B</option>
+    </select>
+
+    <label class="block mt-4 mb-2">Mood:</label>
+    <input id="mood" placeholder="e.g. heartbreak / love / toxic" class="w-full p-2 rounded text-black" />
+
+    <button onclick="generateSong()" class="mt-4 bg-pink-500 px-4 py-2 rounded-xl">Generate Song</button>
+  </div>
+
+  <div class="bg-gray-800 p-4 rounded-2xl">
+    <h2 class="text-xl mb-2">🎤 Generated Lyrics</h2>
+    <pre id="output" class="whitespace-pre-wrap"></pre>
+  </div>
+</div>
+
+<script>
+function generateSong() {
+  const genre = document.getElementById('genre').value;
+  const mood = document.getElementById('mood').value;
+
+  let lyrics = '';
+
+  if (genre === 'tpop') {
+    lyrics = `[Verse]
+ลมพัดเบาในคืนที่ไม่มีเธอ
+แสงไฟยังเหมือนเดิมทุกอย่าง
+ฉันยังอยู่ตรงนี้เหมือนวันวาน
+แต่ไม่มีเธออยู่ข้างกัน
+
+[Hook]
+เกือบจะรัก เกือบจะใช่
+แต่สุดท้ายก็หายไป
+เรายังอยู่ในใจ
+แต่ไม่เคยได้อยู่จริง`;
+  }
+
+  if (genre === 'kpop') {
+    lyrics = `[Verse]
+Midnight glow, we running slow
+Feel the vibe, just let it go
+
+[Hook]
+Na-na we don’t fall
+Yeah we standing tall
+Run it up, don’t stop
+We can take it all`;
+  }
+
+  if (genre === 'rnb') {
+    lyrics = `[Verse]
+2AM and your voice still calling
+Lights down but my mind still falling
+
+[Hook]
+Say it slow, don’t let go
+We don’t need to know
+What this is tonight
+Just stay in the low`;
+  }
+
+  document.getElementById('output').innerText = lyrics;
+}
+</script>
+
+</body>
+</html>
+
+<!-- ================= FULL SONG (LABEL LEVEL) ================= -->
+
+<!--
+SONG TITLE: "Almost Enough"
+GENRE: T-POP x R&B Hybrid
+BPM: 102
+KEY: F# Minor
+
+STRUCTURE:
+Intro
+Verse 1
+Pre-Chorus
+Chorus
+Verse 2
+Pre-Chorus
+Chorus
+Bridge
+Final Chorus
+Outro
+
+MELODY GUIDE:
+Verse: low, minimal notes
+Pre: rising melody
+Chorus: wide range, emotional peak
+
+LYRICS:
+
+[Verse 1]
+ลมยังพัดในห้องเดิม
+แก้วใบนั้นยังเหมือนเดิม
+แต่เธอหายไปจากตรงนี้
+
+[Pre-Chorus]
+เราคุยกันเหมือนตลอดไป
+แต่เธอไม่เคยพูดมันออกมา
+
+[Chorus]
+เกือบจะรัก เกือบจะพอ
+เกือบจะไม่ต้องรออีกแล้ว
+แต่เธอเลือกเดินจากไป
+
+[Bridge]
+ถ้าฉันพูดก่อนวันนั้น
+อะไรจะเปลี่ยนไปไหม
+
+-->
